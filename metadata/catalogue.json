@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "dataset": "sjonabok-data-steyner1533",
+  "dataset": "sjonabok-data-steyner1534",
   "source_url": "https://archive.org/details/steyner15341887modelbuchuhb",
   "object": {
-    "code": "steyner1533",
+    "code": "steyner1534",
     "title": "Heinrich Steyners 1534 Modelbuch (1887 reprint)",
     "author": "",
     "publisher": "Heinrich Steyner",
@@ -17,7 +17,7 @@
     "kind": "printed pattern book (woodcut)",
     "status": "First pass · 29 draft grids",
     "work_group": "steyner-modelbuch",
-    "notes": "The source dates the model book to 1534. The repository name retains the earlier working date of 1533. This scan is of an 1887 facsimile with 52 plates, often two per scan image, and two pages of commentary. Design pages include mixed techniques. Candidate boundaries and the counted portions on mixed plates need confirmation."
+    "notes": "The source dates the model book to 1534. This scan is of an 1887 facsimile with 52 plates, often two per scan image, and two pages of commentary. Design pages include mixed techniques. Candidate boundaries and the counted portions on mixed plates need confirmation."
   },
   "overview": {
     "archive_page_count": 28,
