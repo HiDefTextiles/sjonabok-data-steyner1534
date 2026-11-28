@@ -1,0 +1,969 @@
+{
+  "toolkit_revision": "6b4f3183406563617712e04dfdfea71b070d9821",
+  "archive_item": "steyner15341887modelbuchuhb",
+  "pages": [
+    {
+      "page": "n0",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n0/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n0_b1",
+          "box": [
+            125,
+            72,
+            682,
+            875
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 137,
+          "cols": 103,
+          "pitch_x": 5.39,
+          "pitch_y": 5.39,
+          "threshold": 0.353,
+          "uncertain": 1176,
+          "fill": 0.572,
+          "grid_id": "steyner1533_0_p1"
+        },
+        {
+          "name": "n0_b2",
+          "box": [
+            125,
+            72,
+            682,
+            875
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 7,
+          "cols": 103,
+          "pitch_x": 5.39,
+          "pitch_y": 5.39,
+          "threshold": 0.353,
+          "uncertain": 23,
+          "fill": 0.139,
+          "grid_id": "steyner1533_0_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n1",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n1/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n1_b1",
+          "box": [
+            167,
+            69,
+            699,
+            841
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 160,
+          "cols": 106,
+          "pitch_x": 4.89,
+          "pitch_y": 4.89,
+          "threshold": 0.318,
+          "uncertain": 1191,
+          "fill": 0.509,
+          "grid_id": "steyner1533_1_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n2",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n2/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n2_b1",
+          "box": [
+            156,
+            67,
+            681,
+            843
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 144,
+          "cols": 93,
+          "pitch_x": 5.4,
+          "pitch_y": 5.4,
+          "threshold": 0.416,
+          "uncertain": 502,
+          "fill": 0.507,
+          "grid_id": "steyner1533_2_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n3",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n3/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n3_b1",
+          "box": [
+            846,
+            57,
+            1343,
+            802
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 84,
+          "cols": 57,
+          "pitch_x": 8.72,
+          "pitch_y": 8.72,
+          "threshold": 0.431,
+          "uncertain": 559,
+          "fill": 0.36,
+          "grid_id": "steyner1533_3_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n4",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n4/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n4_b1",
+          "box": [
+            110,
+            58,
+            634,
+            795
+          ],
+          "angle": 0.49999999999998934,
+          "rows": 141,
+          "cols": 100,
+          "pitch_x": 5.23,
+          "pitch_y": 5.23,
+          "threshold": 0.369,
+          "uncertain": 504,
+          "fill": 0.56,
+          "grid_id": "steyner1533_4_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n5",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n5/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n5_b1",
+          "box": [
+            879,
+            63,
+            1384,
+            785
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 14,
+          "cols": 83,
+          "pitch_x": 6.22,
+          "pitch_y": 6.22,
+          "threshold": 0.365,
+          "uncertain": 124,
+          "fill": 0.616,
+          "grid_id": "steyner1533_5_p1"
+        },
+        {
+          "name": "n5_b2",
+          "box": [
+            879,
+            63,
+            1384,
+            785
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 95,
+          "cols": 83,
+          "pitch_x": 6.22,
+          "pitch_y": 6.22,
+          "threshold": 0.365,
+          "uncertain": 938,
+          "fill": 0.537,
+          "grid_id": "steyner1533_5_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n6",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n6/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n6_b1",
+          "box": [
+            155,
+            58,
+            676,
+            848
+          ],
+          "angle": 0.9499999999999877,
+          "rows": 152,
+          "cols": 106,
+          "pitch_x": 4.88,
+          "pitch_y": 4.88,
+          "threshold": 0.361,
+          "uncertain": 1686,
+          "fill": 0.637,
+          "grid_id": "steyner1533_6_p1"
+        },
+        {
+          "name": "n6_b2",
+          "box": [
+            155,
+            58,
+            676,
+            848
+          ],
+          "angle": 0.9499999999999877,
+          "rows": 8,
+          "cols": 106,
+          "pitch_x": 4.88,
+          "pitch_y": 4.88,
+          "threshold": 0.361,
+          "uncertain": 44,
+          "fill": 0.142,
+          "grid_id": "steyner1533_6_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n7",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n7/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n7_b1",
+          "box": [
+            156,
+            59,
+            677,
+            814
+          ],
+          "angle": 0.6999999999999886,
+          "rows": 157,
+          "cols": 109,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.329,
+          "uncertain": 1286,
+          "fill": 0.592,
+          "grid_id": "steyner1533_7_p1"
+        },
+        {
+          "name": "n7_b2",
+          "box": [
+            156,
+            59,
+            677,
+            814
+          ],
+          "angle": 0.6999999999999886,
+          "rows": 7,
+          "cols": 109,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.329,
+          "uncertain": 49,
+          "fill": 0.104,
+          "grid_id": "steyner1533_7_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n8",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n8/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n8_b1",
+          "box": [
+            183,
+            72,
+            701,
+            895
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 99,
+          "cols": 59,
+          "pitch_x": 8.11,
+          "pitch_y": 8.11,
+          "threshold": 0.337,
+          "uncertain": 521,
+          "fill": 0.504,
+          "grid_id": "steyner1533_8_p1"
+        },
+        {
+          "name": "n8_b2",
+          "box": [
+            183,
+            72,
+            701,
+            895
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 4,
+          "cols": 60,
+          "pitch_x": 8.11,
+          "pitch_y": 8.11,
+          "threshold": 0.337,
+          "uncertain": 0,
+          "fill": 0.0
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n9",
+      "scan_page_type": "Title",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n9/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n9_b1",
+          "box": [
+            155,
+            75,
+            684,
+            901
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 97,
+          "cols": 62,
+          "pitch_x": 8.88,
+          "pitch_y": 8.88,
+          "threshold": 0.361,
+          "uncertain": 576,
+          "fill": 0.491,
+          "grid_id": "steyner1533_9_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n10",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n10/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n10_b1",
+          "box": [
+            155,
+            71,
+            688,
+            916
+          ],
+          "angle": 1.699999999999985,
+          "rows": 110,
+          "cols": 73,
+          "pitch_x": 7.28,
+          "pitch_y": 7.28,
+          "threshold": 0.373,
+          "uncertain": 730,
+          "fill": 0.596,
+          "grid_id": "steyner1533_10_p1"
+        },
+        {
+          "name": "n10_b2",
+          "box": [
+            155,
+            71,
+            688,
+            916
+          ],
+          "angle": 1.699999999999985,
+          "rows": 5,
+          "cols": 73,
+          "pitch_x": 7.28,
+          "pitch_y": 7.28,
+          "threshold": 0.373,
+          "uncertain": 14,
+          "fill": 0.09,
+          "grid_id": "steyner1533_10_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n11",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n11/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n11_b1",
+          "box": [
+            165,
+            65,
+            678,
+            907
+          ],
+          "angle": 0.24999999999999023,
+          "rows": 98,
+          "cols": 61,
+          "pitch_x": 8.37,
+          "pitch_y": 8.37,
+          "threshold": 0.373,
+          "uncertain": 621,
+          "fill": 0.504,
+          "grid_id": "steyner1533_11_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n12",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n12/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n12_b1",
+          "box": [
+            132,
+            63,
+            652,
+            904
+          ],
+          "angle": 0.6999999999999886,
+          "rows": 51,
+          "cols": 34,
+          "pitch_x": 15.28,
+          "pitch_y": 15.28,
+          "threshold": 0.427,
+          "uncertain": 449,
+          "fill": 0.59,
+          "grid_id": "steyner1533_12_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n13",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n13/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n13_b1",
+          "box": [
+            866,
+            51,
+            1387,
+            850
+          ],
+          "angle": 1.0499999999999874,
+          "rows": 48,
+          "cols": 31,
+          "pitch_x": 16.81,
+          "pitch_y": 16.81,
+          "threshold": 0.486,
+          "uncertain": 398,
+          "fill": 0.585,
+          "grid_id": "steyner1533_13_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n14",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n14/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n14_b1",
+          "box": [
+            151,
+            59,
+            672,
+            874
+          ],
+          "angle": 0.9499999999999877,
+          "rows": 93,
+          "cols": 63,
+          "pitch_x": 8.38,
+          "pitch_y": 8.38,
+          "threshold": 0.341,
+          "uncertain": 787,
+          "fill": 0.587,
+          "grid_id": "steyner1533_14_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n15",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n15/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [],
+      "status": "no grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n16",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n16/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n16_b1",
+          "box": [
+            144,
+            65,
+            666,
+            870
+          ],
+          "angle": 0.3499999999999899,
+          "rows": 93,
+          "cols": 61,
+          "pitch_x": 8.64,
+          "pitch_y": 8.64,
+          "threshold": 0.357,
+          "uncertain": 533,
+          "fill": 0.582,
+          "grid_id": "steyner1533_16_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n17",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n17/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1518,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n17_b1",
+          "box": [
+            198,
+            61,
+            671,
+            832
+          ],
+          "angle": 0.7499999999999885,
+          "rows": 11,
+          "cols": 10,
+          "pitch_x": 45.08,
+          "pitch_y": 45.08,
+          "threshold": 0.541,
+          "uncertain": 34,
+          "fill": 0.509,
+          "grid_id": "steyner1533_17_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n18",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n18/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1517,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n18_b1",
+          "box": [
+            194,
+            79,
+            682,
+            849
+          ],
+          "angle": 0.8499999999999881,
+          "rows": 22,
+          "cols": 13,
+          "pitch_x": 35.61,
+          "pitch_y": 35.61,
+          "threshold": 0.38,
+          "uncertain": 52,
+          "fill": 0.556,
+          "grid_id": "steyner1533_18_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n19",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n19/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1517,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n19_b1",
+          "box": [
+            153,
+            83,
+            636,
+            859
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 54,
+          "cols": 35,
+          "pitch_x": 13.64,
+          "pitch_y": 13.64,
+          "threshold": 0.431,
+          "uncertain": 296,
+          "fill": 0.557,
+          "grid_id": "steyner1533_19_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n20",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n20/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1517,
+        1114
+      ],
+      "candidates": [],
+      "status": "no grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n21",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n21/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1517,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n21_b1",
+          "box": [
+            215,
+            93,
+            700,
+            868
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 82,
+          "cols": 51,
+          "pitch_x": 9.56,
+          "pitch_y": 9.56,
+          "threshold": 0.451,
+          "uncertain": 1005,
+          "fill": 0.522,
+          "grid_id": "steyner1533_21_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n22",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n22/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1517,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n22_b1",
+          "box": [
+            168,
+            103,
+            652,
+            877
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 58,
+          "cols": 39,
+          "pitch_x": 12.42,
+          "pitch_y": 12.42,
+          "threshold": 0.478,
+          "uncertain": 330,
+          "fill": 0.654,
+          "grid_id": "steyner1533_22_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n23",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n23/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1517,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n23_b1",
+          "box": [
+            869,
+            103,
+            1342,
+            879
+          ],
+          "angle": 0.49999999999998934,
+          "rows": 49,
+          "cols": 32,
+          "pitch_x": 14.84,
+          "pitch_y": 14.84,
+          "threshold": 0.49,
+          "uncertain": 298,
+          "fill": 0.584,
+          "grid_id": "steyner1533_23_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n24",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n24/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1517,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n24_b1",
+          "box": [
+            832,
+            108,
+            1310,
+            876
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 62,
+          "cols": 42,
+          "pitch_x": 11.57,
+          "pitch_y": 11.57,
+          "threshold": 0.514,
+          "uncertain": 384,
+          "fill": 0.492,
+          "grid_id": "steyner1533_24_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n25",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n25/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1517,
+        1114
+      ],
+      "candidates": [
+        {
+          "name": "n25_b1",
+          "box": [
+            207,
+            95,
+            689,
+            870
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 99,
+          "cols": 60,
+          "pitch_x": 7.88,
+          "pitch_y": 7.88,
+          "threshold": 0.38,
+          "uncertain": 1044,
+          "fill": 0.54,
+          "grid_id": "steyner1533_25_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n26",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n26/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1006,
+        1589
+      ],
+      "candidates": [
+        {
+          "name": "n26_b1",
+          "box": [
+            69,
+            432,
+            856,
+            1423
+          ],
+          "angle": -0.250000000000008,
+          "rows": 40,
+          "cols": 34,
+          "pitch_x": 23.14,
+          "pitch_y": 23.14,
+          "threshold": 0.663,
+          "uncertain": 496,
+          "fill": 0.639
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n27",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/steyner15341887modelbuchuhb/page/n27/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1003,
+        1612
+      ],
+      "candidates": [
+        {
+          "name": "n27_b1",
+          "box": [
+            138,
+            129,
+            908,
+            1060
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 39,
+          "cols": 31,
+          "pitch_x": 23.97,
+          "pitch_y": 23.97,
+          "threshold": 0.694,
+          "uncertain": 364,
+          "fill": 0.75
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    }
+  ]
+}

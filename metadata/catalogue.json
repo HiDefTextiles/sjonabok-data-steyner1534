@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-steyner1533",
+  "source_url": "https://archive.org/details/steyner15341887modelbuchuhb",
+  "object": {
+    "code": "steyner1533",
+    "title": "Heinrich Steyners 1534 Modelbuch (1887 reprint)",
+    "author": "",
+    "publisher": "Heinrich Steyner",
+    "place": "Augsburg",
+    "year": 1534,
+    "first_edition": "",
+    "holder": "Heidelberg University Library",
+    "accession": "",
+    "record_url": "https://archive.org/details/steyner15341887modelbuchuhb",
+    "rights": "Public-domain designs. Source scans linked only.",
+    "kind": "printed pattern book (woodcut)",
+    "status": "First pass · 29 draft grids",
+    "work_group": "steyner-modelbuch",
+    "notes": "The source dates the model book to 1534. The repository name retains the earlier working date of 1533. This scan is of an 1887 facsimile with 52 plates, often two per scan image, and two pages of commentary. Design pages include mixed techniques. Candidate boundaries and the counted portions on mixed plates need confirmation."
+  },
+  "overview": {
+    "archive_page_count": 28,
+    "eligible_design_pages": 26,
+    "archive_date_as_listed": "1534"
+  },
+  "references": [
+    {
+      "url": "https://archive.org/details/steyner15341887modelbuchuhb",
+      "description": "52 plates and a 2 page article written by A.L. in <i>Zeitschrift des Badischen Kunstgewerbevereins zu Karlsruhe</i>, 1887, heft 3 (p. 49-50 + plates)<br /><br />In the collections of Heidelberg University, University Libraries.<br />Contact this institution for additional use information<br />"
+    }
+  ],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/steyner15341887modelbuchuhb",
+      "role": "exact source scan"
+    }
+  ]
+}
