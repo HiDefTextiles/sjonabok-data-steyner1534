@@ -38,5 +38,12 @@
       "url": "https://archive.org/details/steyner15341887modelbuchuhb",
       "role": "exact source scan"
     }
-  ]
+  ],
+  "gallery_source": {
+    "source_type": "Facsimile scan",
+    "year": 1887,
+    "title": "1887 facsimile of Heinrich Steyner’s Modelbuch",
+    "url": "https://archive.org/details/steyner15341887modelbuchuhb",
+    "scope": "The scan reproduces an 1887 facsimile of the 1534 Augsburg edition."
+  }
 }
