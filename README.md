@@ -1,6 +1,6 @@
 # Heinrich Steyner's Modelbuch (1534)
 
-The [draft TXT gallery](https://sjonabok.github.io/sjonabok-data-steyner1534/) contains 29 draft grids from 24 pages. The first-pass report covers all 28 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://sjonabok.github.io/data-steyner1534/) contains 29 draft grids from 24 pages. The first-pass report covers all 28 scan pages. Candidate grid fit and motif boundaries still need review.
 
 The source dates the model book to 1534. This scan is of an 1887 facsimile with 52 plates, often two per scan image, and two pages of commentary. Design pages include mixed techniques. Candidate boundaries and the counted portions on mixed plates need confirmation.
 
