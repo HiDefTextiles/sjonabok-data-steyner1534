@@ -6,7 +6,7 @@ The source dates the model book to 1534. This scan is of an 1887 facsimile with 
 
 [Scan and copy IDs](books/scans.csv) identify each physical copy and its scan. [Chart source links](books/chart_sources.csv) attach readings to the source page. Future scans of this edition can be added to the same tables using a different scan ID.
 
-We read the [Internet Archive scan](https://archive.org/details/steyner15341887modelbuchuhb) through its page download endpoint, generally requesting scale 4. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/sjonabok/Sjonabok/tree/6b4f3183406563617712e04dfdfea71b070d9821/books/woodcut.py) produced counted-grid candidates. The chart ledger identifies the layout per grid.
+We read the [Internet Archive scan](https://archive.org/details/steyner15341887modelbuchuhb) through its page download endpoint, generally requesting scale 4. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/sjonabok/digitiser/tree/6b4f3183406563617712e04dfdfea71b070d9821/books/woodcut.py) produced counted-grid candidates. The chart ledger identifies the layout per grid.
 
 Public-domain designs. Source scans linked only. [Holding institution record](https://archive.org/details/steyner15341887modelbuchuhb).
 
